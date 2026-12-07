@@ -117,6 +117,35 @@ These are the features that make the app stand out.
 
 ## Project Workflow
 
+<div align="center">
+
+| ![📁 1 UPLOAD](https://img.shields.io/badge/%F0%9F%93%81%201%20UPLOAD-4F46E5?style=for-the-badge) | ![📊 2 EXPLORE](https://img.shields.io/badge/%F0%9F%93%8A%202%20EXPLORE-0EA5E9?style=for-the-badge) | ![🧹 3 CLEAN](https://img.shields.io/badge/%F0%9F%A7%B9%203%20CLEAN-10B981?style=for-the-badge) | ![📉 4 VISUALIZE](https://img.shields.io/badge/%F0%9F%93%89%204%20VISUALIZE-F59E0B?style=for-the-badge) | ![🧠 5 AI INSIGHTS](https://img.shields.io/badge/%F0%9F%A7%A0%205%20AI%20INSIGHTS-F43F5E?style=for-the-badge) | ![🤖 6 PREDICT](https://img.shields.io/badge/%F0%9F%A4%96%206%20PREDICT-06B6D4?style=for-the-badge) | ![💬 7 AI CHAT](https://img.shields.io/badge/%F0%9F%92%AC%207%20AI%20CHAT-EC4899?style=for-the-badge) | ![📥 8 DOWNLOAD](https://img.shields.io/badge/%F0%9F%93%A5%208%20DOWNLOAD-7C3AED?style=for-the-badge) |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| CSV or Excel file | Overview, types, missing values | Fix data, apply or reset | Charts, correlations, outliers | One-click written report | Compare models, best model and loss | Ask questions in plain English | Notebook and cleaned CSV |
+
+</div>
+
+### Step by Step
+
+| Step | Stage | What happens | Code |
+|---|---|---|---|
+| 1 | **Load** | The user uploads a `.csv`, `.xlsx` or `.xls` file. It is read into a pandas DataFrame. | `utils/data_loader.py` |
+| 2 | **Session reset** | A file signature (name, size, hash) detects a new upload and clears old cleaning options, charts, models and chat history. | `app.py` |
+| 3 | **Explore** | Overview, data types, missing values, statistical summary, data health score. | `utils/eda.py` |
+| 4 | **Clean** | The chosen options are applied to a **copy** of the original data. A change log is shown. The cleaned data then replaces the original in every tab. | `clean_dataframe()` in `app.py` |
+| 5 | **Visualize** | Histogram, boxplot, countplot, bar chart, single-column profile, correlation heatmap, outlier boxplot and z-score chart. | `utils/eda.py` |
+| 6 | **AI Insights** | One click generates a written report with key findings and recommendations for your (cleaned) dataset. | `utils/ai_insights.py` |
+| 7 | **Predict** | A target column is picked automatically, models are compared, loss by model is charted and a model and loss are recommended. | `utils/predictive_model.py` |
+| 8 | **AI Chat** | The floating **💬 Ask AI** button answers questions about your dataset in plain English, with chat history. | `utils/ai_insights.py` |
+| 9 | **Download** | Charts added with "Add to notebook" are written into a reproducible `.ipynb`. The cleaned data can also be downloaded as CSV. | `utils/notebook_generator.py` |
+
+### State Handling
+
+- `orig_df` always holds the untouched upload.
+- `clean_df` holds the cleaned version, if you applied cleaning. Everything in the app reads from it when present.
+- Applying or resetting cleaning clears dependent results (models, insights, selected columns) so nothing stale is shown.
+- `nb_plots` holds the charts queued for the notebook export.
+
 ```mermaid
 flowchart TD
     A[📁 Upload CSV / Excel] --> B[data_loader.load_dataset]
