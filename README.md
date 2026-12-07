@@ -137,31 +137,11 @@ These are the features that make the app stand out.
 | 3 | **Explore** | Overview, data types, missing values, statistical summary, data health score. | `utils/eda.py` |
 | 4 | **Clean** | The chosen options are applied to a **copy** of the original data. A change log is shown. The cleaned data then replaces the original in every tab. | `clean_dataframe()` in `app.py` |
 | 5 | **Visualize** | Histogram, boxplot, countplot, bar chart, single-column profile, correlation heatmap, outlier boxplot and z-score chart. | `utils/eda.py` |
-| 6 | **AI Insights** | One click generates a written report with key findings and recommendations for your (cleaned) dataset. | `utils/ai_insights.py` |
-| 7 | **Predict** | A target column is picked automatically, models are compared, loss by model is charted and a model and loss are recommended. | `utils/predictive_model.py` |
-| 8 | **AI Chat** | The floating **💬 Ask AI** button answers questions about your dataset in plain English, with chat history. | `utils/ai_insights.py` |
-| 9 | **Download** | Charts added with "Add to notebook" are written into a reproducible `.ipynb`. The cleaned data can also be downloaded as CSV. | `utils/notebook_generator.py` |
-
-
-### Step by Step
-
-| Step | Stage | What happens | Code |
-|---|---|---|---|
-| 1 | **Load** | The user uploads a `.csv`, `.xlsx` or `.xls` file. It is read into a pandas DataFrame. | `utils/data_loader.py` |
-| 2 | **Session reset** | A file signature (name, size, hash) detects a new upload and clears old cleaning options, charts, models and chat history. | `app.py` |
-| 3 | **Explore** | Overview, data types, missing values, statistical summary, data health score. | `utils/eda.py` |
-| 4 | **Clean** | The chosen options are applied to a **copy** of the original data. A change log is shown. The cleaned data then replaces the original in every tab. | `clean_dataframe()` in `app.py` |
-| 5 | **Visualize** | Histogram, boxplot, countplot, bar chart, single-column profile, correlation heatmap, outlier boxplot and z-score chart. | `utils/eda.py` |
 | 6 | **Analyze with AI** | Generate a written insights report, or ask questions in the floating chat. | `utils/ai_insights.py` |
 | 7 | **Predict** | A target column is picked automatically, models are compared, loss by model is charted and a model and loss are recommended. | `utils/predictive_model.py` |
 | 8 | **Export** | Charts added with "Add to notebook" are written into a reproducible `.ipynb`. The cleaned data can also be downloaded as CSV. | `utils/notebook_generator.py` |
-
-### State Handling
-
-- `orig_df` always holds the untouched upload.
-- `clean_df` holds the cleaned version, if you applied cleaning. Everything in the app reads from it when present.
-- Applying or resetting cleaning clears dependent results (models, insights, selected columns) so nothing stale is shown.
-- `nb_plots` holds the charts queued for the notebook export.
+| 9 | **AI Chat** | The floating **💬 Ask AI** button answers questions about your dataset in plain English, with chat history. | `utils/ai_insights.py` |
+| 10 | **Download** | Charts added with "Add to notebook" are written into a reproducible `.ipynb`. The cleaned data can also be downloaded as CSV. | `utils/notebook_generator.py` |
 
 ---
 
@@ -195,22 +175,6 @@ Upload  →  Explore  →  Clean  →  Re-check  →  Visualize  →  Insights /
 
 ---
 
-## Tools and Technologies Used
-
-| Layer | Technology |
-|---|---|
-| Language | Python 3.10+ |
-| Web App | Streamlit |
-| Data Processing | Pandas, NumPy |
-| Visualizations | Matplotlib, Seaborn |
-| Machine Learning | Scikit-learn (model comparison in the Predict tab) |
-| AI Features | Language model API (AI Insights and Ask AI chat) |
-| File Support | CSV, Excel via `openpyxl` (`.xlsx`) and `xlrd` (`.xls`) |
-| Notebook Export | Jupyter Notebook (`.ipynb`) |
-| UI Styling | Custom HTML + CSS, Manrope font (Google Fonts) |
-| Version Control | Git and GitHub |
-
----
 
 ## Project Structure
 
