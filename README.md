@@ -142,38 +142,6 @@ These are the features that make the app stand out.
 | 8 | **AI Chat** | The floating **💬 Ask AI** button answers questions about your dataset in plain English, with chat history. | `utils/ai_insights.py` |
 | 9 | **Download** | Charts added with "Add to notebook" are written into a reproducible `.ipynb`. The cleaned data can also be downloaded as CSV. | `utils/notebook_generator.py` |
 
-### State Handling
-
-- `orig_df` always holds the untouched upload.
-- `clean_df` holds the cleaned version, if you applied cleaning. Everything in the app reads from it when present.
-- Applying or resetting cleaning clears dependent results (models, insights, selected columns) so nothing stale is shown.
-- `nb_plots` holds the charts queued for the notebook export.
-
-```mermaid
-flowchart TD
-    A[📁 Upload CSV / Excel] --> B[data_loader.load_dataset]
-    B --> C{New file?}
-    C -- Yes --> D[Reset session state]
-    C -- No --> E[Keep current state]
-    D --> F[Original DataFrame]
-    E --> F
-    F --> G[🧹 Cleaning tab]
-    G -- Apply cleaning --> H[Cleaned DataFrame]
-    G -- Reset --> F
-    F --> I[Active DataFrame]
-    H --> I
-    I --> J[📊 Overview and 🔤 Columns]
-    I --> K[📉 Charts and 🔍 Single Column]
-    I --> L[🔗 Correlations and 🚨 Outliers]
-    I --> M[🧠 AI Insights and 💬 Ask AI]
-    I --> N[🤖 Predict]
-    K -- Add to notebook --> O[Notebook chart queue]
-    L -- Add to notebook --> O
-    I --> P[📓 Notebook tab]
-    O --> P
-    P --> Q[⬇️ Download .ipynb]
-    G --> R[⬇️ Download cleaned CSV]
-```
 
 ### Step by Step
 
