@@ -117,27 +117,28 @@ These are the features that make the app stand out.
 
 ## Project Workflow
 
-<div align="center">
+<h2 align="center">Project Workflow</h2>
 
-<img src="https://img.shields.io/badge/%F0%9F%93%81%201%20UPLOAD-4F46E5?style=for-the-badge" height="42" />
-&nbsp; <span style="font-size:24px; vertical-align:middle;">➜</span> &nbsp;
-<img src="https://img.shields.io/badge/%F0%9F%93%8A%202%20EXPLORE-0EA5E9?style=for-the-badge" height="42" />
-&nbsp; <span style="font-size:24px; vertical-align:middle;">➜</span> &nbsp;
-<img src="https://img.shields.io/badge/%F0%9F%A7%B9%203%20CLEAN-10B981?style=for-the-badge" height="42" />
-&nbsp; <span style="font-size:24px; vertical-align:middle;">➜</span> &nbsp;
-<img src="https://img.shields.io/badge/%F0%9F%93%89%204%20VISUALIZE-F59E0B?style=for-the-badge" height="42" />
-&nbsp; <span style="font-size:24px; vertical-align:middle;">➜</span> &nbsp;
-<img src="https://img.shields.io/badge/%F0%9F%A7%A0%205%20AI%20INSIGHTS-F43F5E?style=for-the-badge" height="42" />
-&nbsp; <span style="font-size:24px; vertical-align:middle;">➜</span> &nbsp;
-<br><br>
-<img src="https://img.shields.io/badge/%F0%9F%A4%96%206%20PREDICT-06B6D4?style=for-the-badge" height="42" />
-&nbsp; <span style="font-size:24px; vertical-align:middle;">➜</span> &nbsp;
-<img src="https://img.shields.io/badge/%F0%9F%92%AC%207%20AI%20CHAT-EC4899?style=for-the-badge" height="42" />
-&nbsp; <span style="font-size:24px; vertical-align:middle;">➜</span> &nbsp;
-<img src="https://img.shields.io/badge/%F0%9F%93%A5%208%20DOWNLOAD-7C3AED?style=for-the-badge" height="42" />
-
-</div>
-
+<table align="center">
+<tr>
+<td align="center" valign="middle"><img src="https://img.shields.io/badge/%F0%9F%93%81%201%20UPLOAD-4F46E5?style=for-the-badge"></td>
+<td align="center" valign="middle">➜</td>
+<td align="center" valign="middle"><img src="https://img.shields.io/badge/%F0%9F%93%8A%202%20EXPLORE-0EA5E9?style=for-the-badge"></td>
+<td align="center" valign="middle">➜</td>
+<td align="center" valign="middle"><img src="https://img.shields.io/badge/%F0%9F%A7%B9%203%20CLEAN-10B981?style=for-the-badge"></td>
+<td align="center" valign="middle">➜</td>
+<td align="center" valign="middle"><img src="https://img.shields.io/badge/%F0%9F%93%89%204%20VISUALIZE-F59E0B?style=for-the-badge"></td>
+<td align="center" valign="middle">➜</td>
+<td align="center" valign="middle"><img src="https://img.shields.io/badge/%F0%9F%A7%A0%205%20AI%20INSIGHTS-F43F5E?style=for-the-badge"></td>
+</tr>
+<tr>
+<td align="center" valign="middle"><img src="https://img.shields.io/badge/%F0%9F%A4%96%206%20PREDICT-06B6D4?style=for-the-badge"></td>
+<td align="center" valign="middle">➜</td>
+<td align="center" valign="middle"><img src="https://img.shields.io/badge/%F0%9F%92%AC%207%20AI%20CHAT-EC4899?style=for-the-badge"></td>
+<td align="center" valign="middle">➜</td>
+<td align="center" valign="middle"><img src="https://img.shields.io/badge/%F0%9F%93%A5%208%20DOWNLOAD-7C3AED?style=for-the-badge"></td>
+</tr>
+</table>
 
 
 ### Step by Step
