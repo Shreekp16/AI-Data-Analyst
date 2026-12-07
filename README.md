@@ -129,6 +129,7 @@ These are the features that make the app stand out.
 &nbsp; ➜ &nbsp;
 <img src="https://img.shields.io/badge/%F0%9F%A7%A0%205%20AI%20INSIGHTS-F43F5E?style=for-the-badge" height="50" />
 &nbsp; ➜ &nbsp;
+/br
 <img src="https://img.shields.io/badge/%F0%9F%A4%96%206%20PREDICT-06B6D4?style=for-the-badge" height="50" />
 &nbsp; ➜ &nbsp;
 <img src="https://img.shields.io/badge/%F0%9F%92%AC%207%20AI%20CHAT-EC4899?style=for-the-badge" height="50" />
