@@ -214,14 +214,6 @@ AI-Data-Analyst/
 | Styling looks different after a Streamlit upgrade | Streamlit's `data-testid` names can change. Inspect the element in your browser and update the CSS selector |
 
 ---
-
-## Author
-
-<div align="center">
-
-**Shreenath Pangal**  
-*Aspiring Data Scientist*
-
 [![GitHub](https://img.shields.io/badge/GitHub-shreekp16-181717?style=for-the-badge&logo=github)](https://github.com/shreekp16)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/shreenath-pangal-82b4103a8)
 
