@@ -119,11 +119,7 @@ These are the features that make the app stand out.
 
 <div align="center">
 
-![📁 1 UPLOAD](https://img.shields.io/badge/%F0%9F%93%81%201%20UPLOAD-4F46E5?style=for-the-badge) ➜ ![📊 2 EXPLORE](https://img.shields.io/badge/%F0%9F%93%8A%202%20EXPLORE-0EA5E9?style=for-the-badge) ➜ ![🧹 3 CLEAN](https://img.shields.io/badge/%F0%9F%A7%B9%203%20CLEAN-10B981?style=for-the-badge) ➜ ![📉 4 VISUALIZE](https://img.shields.io/badge/%F0%9F%93%89%204%20VISUALIZE-F59E0B?style=for-the-badge)
-
-⬇️
-
-![🧠 5 AI INSIGHTS](https://img.shields.io/badge/%F0%9F%A7%A0%205%20AI%20INSIGHTS-F43F5E?style=for-the-badge) ➜ ![🤖 6 PREDICT](https://img.shields.io/badge/%F0%9F%A4%96%206%20PREDICT-06B6D4?style=for-the-badge) ➜ ![💬 7 AI CHAT](https://img.shields.io/badge/%F0%9F%92%AC%207%20AI%20CHAT-EC4899?style=for-the-badge) ➜ ![📥 8 DOWNLOAD](https://img.shields.io/badge/%F0%9F%93%A5%208%20DOWNLOAD-7C3AED?style=for-the-badge)
+![📁 1 UPLOAD](https://img.shields.io/badge/%F0%9F%93%81%201%20UPLOAD-4F46E5?style=for-the-badge) ➜ ![📊 2 EXPLORE](https://img.shields.io/badge/%F0%9F%93%8A%202%20EXPLORE-0EA5E9?style=for-the-badge) ➜ ![🧹 3 CLEAN](https://img.shields.io/badge/%F0%9F%A7%B9%203%20CLEAN-10B981?style=for-the-badge) ➜ ![📉 4 VISUALIZE](https://img.shields.io/badge/%F0%9F%93%89%204%20VISUALIZE-F59E0B?style=for-the-badge)➜![🧠 5 AI INSIGHTS](https://img.shields.io/badge/%F0%9F%A7%A0%205%20AI%20INSIGHTS-F43F5E?style=for-the-badge) ➜ ![🤖 6 PREDICT](https://img.shields.io/badge/%F0%9F%A4%96%206%20PREDICT-06B6D4?style=for-the-badge) ➜ ![💬 7 AI CHAT](https://img.shields.io/badge/%F0%9F%92%AC%207%20AI%20CHAT-EC4899?style=for-the-badge) ➜ ![📥 8 DOWNLOAD](https://img.shields.io/badge/%F0%9F%93%A5%208%20DOWNLOAD-7C3AED?style=for-the-badge)
 
 </div>
 ### Step by Step
