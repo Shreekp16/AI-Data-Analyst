@@ -239,38 +239,6 @@ AI-Data-Analyst/
 
 ---
 
-## Installation Guide
-
-**Prerequisites:** Python 3.10+, pip
-
-```bash
-# 1. Clone the repository
-git clone https://github.com/shreekp16/AI-Data-Analyst.git
-cd AI-Data-Analyst
-
-# 2. (Recommended) create a virtual environment
-python -m venv venv
-venv\Scripts\activate          # Windows
-# source venv/bin/activate     # macOS / Linux
-
-# 3. Install dependencies
-pip install -r requirements.txt
-
-# 4. Run the app
-streamlit run app.py
-```
-
-Open `http://localhost:8501` in your browser.
-
-### AI Features Setup
-
-The **AI Insights** tab and the **Ask AI** chat call a language model through `utils/ai_insights.py`. Add your API key as an environment variable or in `.streamlit/secrets.toml`:
-
-```toml
-API_KEY = "your-key-here"
-```
-
-> Use the variable name your code actually reads. Never commit API keys to Git. Add `.streamlit/secrets.toml` and `.env` to `.gitignore`.
 
 ### Troubleshooting
 
