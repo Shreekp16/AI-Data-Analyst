@@ -31,7 +31,6 @@
 
 </div>
 
-> Replace the link above with your deployed Streamlit URL.
 
 ---
 
