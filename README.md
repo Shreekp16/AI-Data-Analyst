@@ -26,7 +26,7 @@
 
 <div align="center">
 
-### 🔗 [Open the AI Data Analyst app](https://your-app-name.streamlit.app/)
+### 🔗 [Open the AI Data Analyst app](https://ai-data-analyst-shreekp.streamlit.app)
 *Upload a CSV or Excel file → Instantly explore, clean and analyze it*
 
 </div>
