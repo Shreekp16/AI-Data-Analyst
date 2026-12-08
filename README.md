@@ -15,7 +15,7 @@
 
 <br/>
 
-[Live Demo](#live-demo) · [Highlights](#key-highlights) · [Features](#features) · [Workflow](#project-workflow) · [How to Use](#how-to-use) · [Tools Used](#tools-and-technologies-used) · [Setup](#installation-guide) · [Author](#author)
+[Live Demo](#live-demo) · [Highlights](#key-highlights) · [Features](#features) · [Workflow](#project-workflow) · [How to Use](#how-to-use) · [Tools Used](#tools-and-technologies-used) · [Setup](#installation-guide) )
 
 </div>
 
