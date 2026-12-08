@@ -4,34 +4,58 @@ import json
 from pathlib import Path
 
 import pandas as pd
+import streamlit as st
 from dotenv import load_dotenv
 from google import genai
 
 
+# ==========================================
+# PROJECT CONFIGURATION
+# ==========================================
+
 # Project root directory
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-# Load environment variables
+# Load local environment variables
 load_dotenv(BASE_DIR / ".env", override=True)
 
-# Updated Gemini model
+# Gemini model
 MODEL_NAME = "gemini-3.5-flash-lite"
 
 
-def get_client():
-    """Create Gemini API client."""
+# ==========================================
+# GEMINI API CLIENT
+# ==========================================
 
+def get_client():
+    """Create Gemini API client for local and cloud deployment."""
+
+    # Load local .env file
     load_dotenv(BASE_DIR / ".env", override=True)
 
+    # First, check local environment variables
     api_key = os.getenv("GOOGLE_API_KEY")
 
+    # If not found, check Streamlit Cloud Secrets
+    if not api_key:
+        try:
+            api_key = st.secrets["GOOGLE_API_KEY"]
+        except (KeyError, FileNotFoundError):
+            api_key = None
+
+    # Validate API key
     if not api_key:
         raise ValueError(
-            "GOOGLE_API_KEY not found. Check your .env file."
+            "GOOGLE_API_KEY not found. "
+            "Check your .env file or Streamlit Cloud Secrets."
         )
 
     return genai.Client(api_key=api_key)
 
+
+# ==========================================
+# GEMINI RESPONSE GENERATION
+# ==========================================
 
 def generate_gemini_response(prompt):
     """Generate text using Gemini Interactions API."""
@@ -46,7 +70,12 @@ def generate_gemini_response(prompt):
     return response.output_text
 
 
+# ==========================================
+# DATASET CONTEXT GENERATION
+# ==========================================
+
 def create_dataset_context(df):
+    """Create a structured summary of the uploaded dataset."""
 
     context = {
         "shape": {
@@ -116,7 +145,12 @@ def create_dataset_context(df):
     )
 
 
+# ==========================================
+# AI DATASET INSIGHTS
+# ==========================================
+
 def generate_ai_insights(df):
+    """Generate AI-powered insights for the uploaded dataset."""
 
     dataset_context = create_dataset_context(df)
 
@@ -152,7 +186,12 @@ IMPORTANT RULES:
     return generate_gemini_response(prompt)
 
 
+# ==========================================
+# AI DATA ANALYST CHATBOT
+# ==========================================
+
 def ask_data_question(df, question, chat_history=None):
+    """Answer user questions about the uploaded dataset."""
 
     dataset_context = create_dataset_context(df)
 
