@@ -166,7 +166,7 @@ Upload  →  Explore  →  Clean  →  Re-check  →  Visualize  →  Insights /
 
 <p align="center">
 
-<img src="assets/screenshots/overview.png" width="48%" alt="Overview tab" /><img src="assets/screenshots/predict.png" width="48%" alt="predict tab" /><img src="assets/screenshots/download.png" width="48%" alt="download tab" />
+<img src="assets/overview.png" width="48%" alt="Overview tab" /><img src="assets/predict.png" width="48%" alt="predict tab" /><img src="assets/download.png" width="48%" alt="download tab" />
 
 
 </p>
