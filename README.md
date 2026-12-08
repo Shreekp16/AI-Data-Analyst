@@ -2,6 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:4F46E5&height=200&section=header&text=📊%20AI%20Data%20Analyst&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Upload%20·%20Clean%20·%20Visualize%20·%20Predict%20·%20Export&descAlignY=58&descSize=18" />
 
+
 <br/>
 
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)[![Streamlit](https://img.shields.io/badge/Streamlit-WebApp-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io)[![Pandas](https://img.shields.io/badge/Pandas-EDA-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org)[![NumPy](https://img.shields.io/badge/NumPy-Computing-013243?style=for-the-badge&logo=numpy&logoColor=white)](https://numpy.org)[![Matplotlib](https://img.shields.io/badge/Matplotlib-Charts-11557C?style=for-the-badge)](https://matplotlib.org)[![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-Models-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)](https://scikit-learn.org)[![Jupyter](https://img.shields.io/badge/Jupyter-Notebook%20Export-F37626?style=for-the-badge&logo=jupyter&logoColor=white)](https://jupyter.org)
